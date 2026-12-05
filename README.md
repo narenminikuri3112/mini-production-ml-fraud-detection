@@ -141,12 +141,3 @@ curl -s -X POST http://127.0.0.1:8000/predict \
 ```bash
 curl -s http://127.0.0.1:8000/metrics
 ```
-
-### 5. Regenerate Submission PDF Report with Your Details
-
-```bash
-python report/generate_report.py \
-  --student-id <YOUR_STUDENT_ID> \
-  --student-name "<YOUR_FULL_NAME>" \
-  --repo-url "https://github.com/<your-username>/<your-repo-name>"
-```
