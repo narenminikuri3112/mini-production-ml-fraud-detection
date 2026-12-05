@@ -1,0 +1,180 @@
+{
+  "thresholds": {
+    "psi_warn": 0.1,
+    "psi_critical": 0.25,
+    "ks_alpha": 0.01,
+    "ks_stat_warn": 0.05
+  },
+  "natural_temporal_drift": [
+    {
+      "feature": "Amount",
+      "psi": 0.00809,
+      "ks_stat": 0.04238,
+      "ks_pvalue": 7.652e-67,
+      "ref_mean": 87.4487,
+      "cur_mean": 78.6331,
+      "status": "OK"
+    },
+    {
+      "feature": "V14",
+      "psi": 0.11287,
+      "ks_stat": 0.1094,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0836,
+      "cur_mean": -0.1325,
+      "status": "WARNING"
+    },
+    {
+      "feature": "V17",
+      "psi": 0.05468,
+      "ks_stat": 0.09823,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0426,
+      "cur_mean": -0.0612,
+      "status": "WARNING"
+    },
+    {
+      "feature": "V12",
+      "psi": 0.2988,
+      "ks_stat": 0.11179,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0981,
+      "cur_mean": 0.1796,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V10",
+      "psi": 0.04742,
+      "ks_stat": 0.051,
+      "ks_pvalue": 1.239e-96,
+      "ref_mean": -0.0314,
+      "cur_mean": 0.0038,
+      "status": "WARNING"
+    },
+    {
+      "feature": "V4",
+      "psi": 0.19228,
+      "ks_stat": 0.17089,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.1147,
+      "cur_mean": -0.1799,
+      "status": "WARNING"
+    },
+    {
+      "feature": "V11",
+      "psi": 0.44578,
+      "ks_stat": 0.19082,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.1929,
+      "cur_mean": -0.3052,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V3",
+      "psi": 1.06529,
+      "ks_stat": 0.4627,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.4955,
+      "cur_mean": -0.7307,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V7",
+      "psi": 0.10079,
+      "ks_stat": 0.11677,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0786,
+      "cur_mean": 0.108,
+      "status": "WARNING"
+    }
+  ],
+  "prediction_score_drift": {
+    "psi": 0.00744,
+    "ks_stat": 0.0371,
+    "ks_pvalue": 2.258e-34,
+    "status": "OK"
+  },
+  "simulated_shift_stress_test": [
+    {
+      "feature": "Amount",
+      "psi": 4.00429,
+      "ks_stat": 0.4281,
+      "ks_pvalue": 0.0,
+      "ref_mean": 87.4487,
+      "cur_mean": 154.7556,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V14",
+      "psi": 1.54703,
+      "ks_stat": 0.5173,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0836,
+      "cur_mean": -0.9849,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V17",
+      "psi": 0.9012,
+      "ks_stat": 0.39412,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.0426,
+      "cur_mean": -0.6109,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V12",
+      "psi": 0.2988,
+      "ks_stat": 0.11179,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0981,
+      "cur_mean": 0.1796,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V10",
+      "psi": 0.04742,
+      "ks_stat": 0.051,
+      "ks_pvalue": 1.239e-96,
+      "ref_mean": -0.0314,
+      "cur_mean": 0.0038,
+      "status": "WARNING"
+    },
+    {
+      "feature": "V4",
+      "psi": 0.19228,
+      "ks_stat": 0.17089,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.1147,
+      "cur_mean": -0.1799,
+      "status": "WARNING"
+    },
+    {
+      "feature": "V11",
+      "psi": 0.44578,
+      "ks_stat": 0.19082,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.1929,
+      "cur_mean": -0.3052,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V3",
+      "psi": 1.06529,
+      "ks_stat": 0.4627,
+      "ks_pvalue": 0.0,
+      "ref_mean": 0.4955,
+      "cur_mean": -0.7307,
+      "status": "CRITICAL"
+    },
+    {
+      "feature": "V7",
+      "psi": 0.10079,
+      "ks_stat": 0.11677,
+      "ks_pvalue": 0.0,
+      "ref_mean": -0.0786,
+      "cur_mean": 0.108,
+      "status": "WARNING"
+    }
+  ]
+}

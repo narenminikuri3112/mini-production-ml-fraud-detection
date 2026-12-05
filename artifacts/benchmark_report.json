@@ -1,0 +1,136 @@
+{
+  "health_snapshot": {
+    "status": "healthy",
+    "model_loaded": true,
+    "operating_mode": "primary_ml",
+    "model_version": "fraud-lgbm-v1.0.0",
+    "artifact_sha256": "9db8ee580171bdf3183a2e2befe5fdd559b07eae0a51098aa8297bdc7d6e4ac5",
+    "decision_threshold": 0.183232,
+    "uptime_seconds": 1.11
+  },
+  "sequential_online": {
+    "e2e_http": {
+      "count": 300,
+      "mean_ms": 11.221,
+      "min_ms": 10.285,
+      "p50_ms": 11.095,
+      "p95_ms": 12.148,
+      "p99_ms": 13.892,
+      "max_ms": 22.038
+    },
+    "server_inference": {
+      "count": 300,
+      "mean_ms": 9.279,
+      "min_ms": 8.491,
+      "p50_ms": 9.162,
+      "p95_ms": 9.924,
+      "p99_ms": 11.909,
+      "max_ms": 19.136
+    },
+    "throughput_rps": 88.83
+  },
+  "concurrent_load": {
+    "workers": 8,
+    "total_requests": 400,
+    "errors": 0,
+    "e2e_http": {
+      "count": 400,
+      "mean_ms": 80.705,
+      "min_ms": 21.639,
+      "p50_ms": 78.913,
+      "p95_ms": 112.775,
+      "p99_ms": 142.92,
+      "max_ms": 149.509
+    },
+    "throughput_rps": 80.66
+  },
+  "micro_batch": {
+    "batch_calls": 20,
+    "batch_size": 250,
+    "total_records": 5000,
+    "e2e_http": {
+      "count": 20,
+      "mean_ms": 34.473,
+      "min_ms": 33.48,
+      "p50_ms": 34.32,
+      "p95_ms": 35.228,
+      "p99_ms": 35.756,
+      "max_ms": 35.888
+    },
+    "throughput_records_per_sec": 7251.2
+  },
+  "edge_case_matrix": [
+    {
+      "case": "Missing 5 PCA Features (Nulls)",
+      "expected_http": 200,
+      "actual_http": 200,
+      "scoring_mode": "primary_ml",
+      "warnings": [
+        "missing_features_imputed:5"
+      ],
+      "passed": true
+    },
+    {
+      "case": "Extreme Outlier (Amount=$500k, V14=-45)",
+      "expected_http": 200,
+      "actual_http": 200,
+      "scoring_mode": "primary_ml",
+      "warnings": [
+        "extreme_amount_outlier:>3000",
+        "extreme_pca_outlier:max_abs=45.0"
+      ],
+      "passed": true
+    },
+    {
+      "case": "Malformed Type (Amount='not_a_number')",
+      "expected_http": 422,
+      "actual_http": 422,
+      "scoring_mode": "rejected",
+      "warnings": [
+        "schema_validation_failed"
+      ],
+      "passed": true
+    },
+    {
+      "case": "Negative Amount (Amount=-125.0)",
+      "expected_http": 422,
+      "actual_http": 422,
+      "scoring_mode": "rejected",
+      "warnings": [
+        "schema_validation_failed"
+      ],
+      "passed": true
+    },
+    {
+      "case": "Schema Drift (Unexpected Extra Field)",
+      "expected_http": 422,
+      "actual_http": 422,
+      "scoring_mode": "rejected",
+      "warnings": [
+        "schema_validation_failed"
+      ],
+      "passed": true
+    },
+    {
+      "case": "Fault Injection -> Heuristic Fallback",
+      "expected_http": 200,
+      "actual_http": 200,
+      "scoring_mode": "heuristic_fallback",
+      "warnings": [
+        "degraded_scoring_fallback_active"
+      ],
+      "passed": true
+    }
+  ],
+  "final_service_metrics": {
+    "total_requests": 743,
+    "total_transactions_scored": 5723,
+    "flagged_fraud_count": 1,
+    "fallback_invocations": 1,
+    "validation_errors": 3,
+    "internal_errors": 0,
+    "latency_p50_ms": 9.048,
+    "latency_p95_ms": 12.747,
+    "latency_p99_ms": 18.74
+  }
+}

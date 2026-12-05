@@ -1,0 +1,240 @@
+{
+  "test_set_rows": 56746,
+  "test_set_frauds": 74,
+  "test_set_fraud_rate": 0.001304,
+  "test_set_total_fraud_dollars": 7727.67,
+  "models": {
+    "Dummy Prior": {
+      "threshold": 0.5,
+      "pr_auc": 0.0013,
+      "roc_auc": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_fraud": 0.0,
+      "f1_macro": 0.49967,
+      "recall_at_80p": 0.0,
+      "recall_at_90p": 0.0,
+      "raw_accuracy": 0.9987,
+      "brier_score": 0.001303,
+      "confusion_matrix": {
+        "tn": 56672,
+        "fp": 0,
+        "fn": 74,
+        "tp": 0
+      },
+      "expected_business_cost_usd": 11100.0,
+      "no_model_cost_usd": 11100.0,
+      "cost_savings_usd": 0.0,
+      "cost_savings_pct": 0.0,
+      "fraud_dollars_prevented": 0.0,
+      "fraud_dollars_missed": 7727.67,
+      "dollar_recovery_rate_pct": 0.0
+    },
+    "Heuristic Rule (Fallback)": {
+      "threshold": 0.217879,
+      "pr_auc": 0.73367,
+      "roc_auc": 0.97924,
+      "precision": 0.64045,
+      "recall": 0.77027,
+      "f1_fraud": 0.69939,
+      "f1_macro": 0.84948,
+      "recall_at_80p": 0.7027,
+      "recall_at_90p": 0.66216,
+      "raw_accuracy": 0.99914,
+      "brier_score": 0.000786,
+      "confusion_matrix": {
+        "tn": 56640,
+        "fp": 32,
+        "fn": 17,
+        "tp": 57
+      },
+      "expected_business_cost_usd": 2870.0,
+      "no_model_cost_usd": 11100.0,
+      "cost_savings_usd": 8230.0,
+      "cost_savings_pct": 74.14,
+      "fraud_dollars_prevented": 5326.66,
+      "fraud_dollars_missed": 2401.01,
+      "dollar_recovery_rate_pct": 68.93,
+      "bootstrap_95_ci": {
+        "pr_auc_95_ci": [
+          0.6173,
+          0.8457
+        ],
+        "f1_fraud_95_ci": [
+          0.6272,
+          0.7736
+        ]
+      }
+    },
+    "Logistic Regression": {
+      "threshold": 0.99,
+      "pr_auc": 0.80064,
+      "roc_auc": 0.97926,
+      "precision": 0.51724,
+      "recall": 0.81081,
+      "f1_fraud": 0.63158,
+      "f1_macro": 0.81548,
+      "recall_at_80p": 0.74324,
+      "recall_at_90p": 0.72973,
+      "raw_accuracy": 0.99877,
+      "brier_score": 0.036028,
+      "confusion_matrix": {
+        "tn": 56616,
+        "fp": 56,
+        "fn": 14,
+        "tp": 60
+      },
+      "expected_business_cost_usd": 2660.0,
+      "no_model_cost_usd": 11100.0,
+      "cost_savings_usd": 8440.0,
+      "cost_savings_pct": 76.04,
+      "fraud_dollars_prevented": 5342.19,
+      "fraud_dollars_missed": 2385.48,
+      "dollar_recovery_rate_pct": 69.13,
+      "bootstrap_95_ci": {
+        "pr_auc_95_ci": [
+          0.7136,
+          0.8797
+        ],
+        "f1_fraud_95_ci": [
+          0.5714,
+          0.7046
+        ]
+      }
+    },
+    "Random Forest": {
+      "threshold": 0.227778,
+      "pr_auc": 0.81202,
+      "roc_auc": 0.95678,
+      "precision": 0.61702,
+      "recall": 0.78378,
+      "f1_fraud": 0.69048,
+      "f1_macro": 0.84501,
+      "recall_at_80p": 0.78378,
+      "recall_at_90p": 0.74324,
+      "raw_accuracy": 0.99908,
+      "brier_score": 0.000522,
+      "confusion_matrix": {
+        "tn": 56636,
+        "fp": 36,
+        "fn": 16,
+        "tp": 58
+      },
+      "expected_business_cost_usd": 2760.0,
+      "no_model_cost_usd": 11100.0,
+      "cost_savings_usd": 8340.0,
+      "cost_savings_pct": 75.14,
+      "fraud_dollars_prevented": 5328.88,
+      "fraud_dollars_missed": 2398.79,
+      "dollar_recovery_rate_pct": 68.96,
+      "bootstrap_95_ci": {
+        "pr_auc_95_ci": [
+          0.7266,
+          0.8908
+        ],
+        "f1_fraud_95_ci": [
+          0.6172,
+          0.7664
+        ]
+      }
+    },
+    "LightGBM (Champion)": {
+      "threshold": 0.183232,
+      "pr_auc": 0.79723,
+      "roc_auc": 0.98215,
+      "precision": 0.76,
+      "recall": 0.77027,
+      "f1_fraud": 0.7651,
+      "f1_macro": 0.8824,
+      "recall_at_80p": 0.77027,
+      "recall_at_90p": 0.71622,
+      "raw_accuracy": 0.99938,
+      "brier_score": 0.000409,
+      "confusion_matrix": {
+        "tn": 56654,
+        "fp": 18,
+        "fn": 17,
+        "tp": 57
+      },
+      "expected_business_cost_usd": 2730.0,
+      "no_model_cost_usd": 11100.0,
+      "cost_savings_usd": 8370.0,
+      "cost_savings_pct": 75.41,
+      "fraud_dollars_prevented": 5090.4,
+      "fraud_dollars_missed": 2637.27,
+      "dollar_recovery_rate_pct": 65.87,
+      "bootstrap_95_ci": {
+        "pr_auc_95_ci": [
+          0.7053,
+          0.874
+        ],
+        "f1_fraud_95_ci": [
+          0.6857,
+          0.8374
+        ]
+      }
+    }
+  },
+  "champion_slice_analysis": [
+    {
+      "slice": "Amount < $10 (Micro)",
+      "transactions": 21674,
+      "frauds": 44,
+      "tp": 36,
+      "fp": 12,
+      "fn": 8,
+      "pr_auc": 0.8463,
+      "precision": 0.75,
+      "recall": 0.8182,
+      "f1": 0.7826
+    },
+    {
+      "slice": "Amount $10 - $100",
+      "transactions": 24979,
+      "frauds": 15,
+      "tp": 11,
+      "fp": 0,
+      "fn": 4,
+      "pr_auc": 0.7653,
+      "precision": 1.0,
+      "recall": 0.7333,
+      "f1": 0.8462
+    },
+    {
+      "slice": "Amount $100 - $500",
+      "transactions": 8480,
+      "frauds": 11,
+      "tp": 8,
+      "fp": 4,
+      "fn": 3,
+      "pr_auc": 0.7803,
+      "precision": 0.6667,
+      "recall": 0.7273,
+      "f1": 0.6957
+    },
+    {
+      "slice": "Amount >= $500 (High)",
+      "transactions": 1613,
+      "frauds": 4,
+      "tp": 2,
+      "fp": 2,
+      "fn": 2,
+      "pr_auc": 0.428,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    {
+      "slice": "Daytime Window (06:00-24:00)",
+      "transactions": 56746,
+      "frauds": 74,
+      "tp": 57,
+      "fp": 18,
+      "fn": 17,
+      "pr_auc": 0.7972,
+      "precision": 0.76,
+      "recall": 0.7703,
+      "f1": 0.7651
+    }
+  ]
+}
